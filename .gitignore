@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_srv.log
+_srv.err
+_chrome_profile/
+data/app.db
+.env

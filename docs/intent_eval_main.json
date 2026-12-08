@@ -1,0 +1,45 @@
+{
+  "total": 112,
+  "correct": 112,
+  "accuracy": 1.0,
+  "avg_confidence": 0.898,
+  "context": {
+    "total": 12,
+    "correct": 12,
+    "accuracy": 1.0,
+    "errors": []
+  },
+  "per_class": {
+    "chat": {
+      "support": 29,
+      "recall": 1.0
+    },
+    "file": {
+      "support": 25,
+      "recall": 1.0
+    },
+    "rag": {
+      "support": 29,
+      "recall": 1.0
+    },
+    "web": {
+      "support": 29,
+      "recall": 1.0
+    }
+  },
+  "confusion": {
+    "chat": {
+      "chat": 29
+    },
+    "file": {
+      "file": 25
+    },
+    "rag": {
+      "rag": 29
+    },
+    "web": {
+      "web": 29
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,177 @@
+{
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "rate": 1.0,
+  "elapsed": 77.97,
+  "results": [
+    {
+      "section": "阶段一 基础",
+      "case": "服务健康检查",
+      "ok": true,
+      "detail": "GET /api/health"
+    },
+    {
+      "section": "阶段一 基础",
+      "case": "登录态识别",
+      "ok": true,
+      "detail": "当前账号 integration_test"
+    },
+    {
+      "section": "阶段一 基础",
+      "case": "新建会话",
+      "ok": true,
+      "detail": "session_id=68"
+    },
+    {
+      "section": "阶段一 基础",
+      "case": "知识库可见",
+      "ok": true,
+      "detail": "1 篇文档 / 129 段"
+    },
+    {
+      "section": "阶段四 M1 记忆",
+      "case": "从自述抽取长期事实",
+      "ok": true,
+      "detail": "抽到：称呼=小林、所在城市=成都、学习/职业目标=AI 应用开发"
+    },
+    {
+      "section": "阶段四 M1 记忆",
+      "case": "会话记忆与主题词",
+      "ok": true,
+      "detail": "摘要：我叫小林… 主题：[]"
+    },
+    {
+      "section": "阶段四 M1 记忆",
+      "case": "指代消解（它 → 主题词）",
+      "ok": true,
+      "detail": "指代消解：它适合我们这种小团队吗 → Agent适合我们这种小团队吗"
+    },
+    {
+      "section": "阶段四 M1 记忆",
+      "case": "长期记忆跨会话可见",
+      "ok": true,
+      "detail": "新会话读到 小林、成都、AI 应用开发"
+    },
+    {
+      "section": "阶段四 M2 路由",
+      "case": "复杂问题识别",
+      "ok": true,
+      "detail": "级别=complex，步骤=2"
+    },
+    {
+      "section": "阶段四 M2 路由",
+      "case": "简单问题直接处理",
+      "ok": true,
+      "detail": "action=answer"
+    },
+    {
+      "section": "阶段四 M2 路由",
+      "case": "缺信息时反问（意图引导）",
+      "ok": true,
+      "detail": "想让我联网查什么？给我个具体对象更准，比如「今天成都天气」「最近 AI "
+    },
+    {
+      "section": "阶段四 M2 路由",
+      "case": "多步执行并合并回答",
+      "ok": true,
+      "detail": "2 步，来源 10 条，引擎 plan-summary"
+    },
+    {
+      "section": "阶段四 M2 路由",
+      "case": "追问沿用上一轮任务",
+      "ok": true,
+      "detail": "intent=rag engine=retrieval"
+    },
+    {
+      "section": "阶段四 M3 推荐",
+      "case": "回答附带后续问题",
+      "ok": true,
+      "detail": "推荐：这个知识点在项目里怎么落地？ / RAG有没有更容易踩坑的地方？"
+    },
+    {
+      "section": "阶段四 M3 推荐",
+      "case": "不同主题给出不同推荐",
+      "ok": true,
+      "detail": "这个知识点在项目里怎么落地？"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "意图路由：你好",
+      "ok": true,
+      "detail": "得到 chat（期望 chat），来源 0 条"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "意图路由：今天成都天气怎么样",
+      "ok": true,
+      "detail": "得到 web（期望 web），来源 5 条"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "意图路由：主流 Agent 开发框",
+      "ok": true,
+      "detail": "得到 rag（期望 rag），来源 2 条"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "意图路由：谢谢",
+      "ok": true,
+      "detail": "得到 chat（期望 chat），来源 0 条"
+    },
+    {
+      "section": "阶段四 路由修正",
+      "case": "就业类问题走联网而不是知识库",
+      "ok": true,
+      "detail": "intent=web engine=web-low"
+    },
+    {
+      "section": "阶段四 路由修正",
+      "case": "「最近有什么新变化」走联网，推荐也不再推回自己",
+      "ok": true,
+      "detail": "intent=web engine=web-low 推荐=['换个来源再看看RAG？', 'RAG有官方说明或公告吗？', '阶段四的三个模块分别要做什么？']"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "未上传文件时给出上传引导",
+      "ok": true,
+      "detail": "file 链路降级提示正常"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "意图调试接口",
+      "ok": true,
+      "detail": "web / 0.95"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "联网搜索接口",
+      "ok": true,
+      "detail": "3 条，后端 bing"
+    },
+    {
+      "section": "阶段二 知识库",
+      "case": "普通账号不可删除",
+      "ok": true,
+      "detail": "can_manage=false"
+    },
+    {
+      "section": "阶段二 知识库",
+      "case": "管理员可删除",
+      "ok": true,
+      "detail": "账号 1 的 can_manage=true"
+    },
+    {
+      "section": "阶段二 上传解析",
+      "case": "上传并解析文件",
+      "ok": true,
+      "detail": "41 字，parse_error=None"
+    },
+    {
+      "section": "阶段三回归",
+      "case": "file 链路读取上传文件",
+      "ok": true,
+      "detail": "intent=file engine=file-excerpt"
+    }
+  ]
+}
